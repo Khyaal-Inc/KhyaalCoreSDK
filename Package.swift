@@ -17,8 +17,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "KhyaalCoreSDK",
-            url: "https://github.com/Khyaal-Inc/KhyaalCoreSDK/releases/download/1.1.3/KhyaalCoreSDK_v1.1.3.xcframework.zip",
-            checksum: "5dbb50b4305e9db4add29b8617acb3b1d11e153c7fb306da37a80d5c9ba7da34"
+            url: "https://github.com/Khyaal-Inc/KhyaalCoreSDK/releases/download/2.0.0/KhyaalCoreSDK_v2.0.0.xcframework.zip",
+            checksum: "a7a133c46ce9f07a47cafd8d6f196a385eb90b4d09c21b0a7c820b2ed16388dc"
         )
     ]
 )
